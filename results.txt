@@ -1,0 +1,25 @@
+Patient Risk Prediction Model - Machine Learning Results
+===========================================================
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       0.82      0.88      0.85       100
+           1       0.73      0.64      0.68        54
+
+    accuracy                           0.79       154
+   macro avg       0.78      0.76      0.77       154
+weighted avg       0.79      0.79      0.79       154
+
+
+Model Performance Metrics:
+--------------------------
+Accuracy: 0.79
+ROC AUC Score: 0.84
+
+
+Model: Logistic Regression
+Dataset: Pima Indians Diabetes Database
+Test Set Size: 154 samples
+Training Set Size: 614 samples
